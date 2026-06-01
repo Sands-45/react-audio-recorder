@@ -92,7 +92,7 @@
     "vite": "^4.4.2",
     "vite-plugin-css-injected-by-js": "^3.1.0",
     "vite-plugin-dts": "^1.4.1",
-    "vitest": "^0.33.0"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.11.6",
